@@ -8,3 +8,8 @@
 - 💀 67
 
 ---
+
+```python
+def funcionDesarrollo():
+    return "Hola desde desarrollo"
+```
